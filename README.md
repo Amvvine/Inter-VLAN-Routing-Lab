@@ -18,6 +18,7 @@ The goal is to allow devices in different VLANs to communicate with each other t
 
 ##  Network Topology
 
+(screenshots/network-topology.png)
 The network consists of:
 - 1 Router (R1)
 - 1 Switch (SW1)
